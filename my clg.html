@@ -1,0 +1,168 @@
+			<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My College</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    header {
+      background: #003366;
+      color: #fff;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+    }
+
+    nav ul li {
+      margin-left: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK3_vwuPUaqVUkWtiE3TInXOkLiDySaWFHTg&s') no-repeat center/cover;
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 20px;
+    }
+
+    /* Sections */
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .courses {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+    }
+
+    .course {
+      background: #f4f4f4;
+      margin: 10px;
+      padding: 20px;
+      width: 30%;
+      border-radius: 8px;
+    }
+
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      nav ul {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .courses {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .course {
+        width: 80%;
+      }
+
+      .hero h2 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Aissms Polytechnic</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Welcome to Aissms Polytechnic</h2>
+</div>
+
+<section>
+  <h2>About Us</h2>
+  <p>Our college provides high-quality education with modern facilities and experienced faculty.</p>
+</section>
+
+<section>
+  <h2>Our Courses</h2>
+  <div class="courses">
+    <div class="course">
+      <h3>Computer Science</h3>
+      <p>Learn programming, AI, and data science.</p>
+    </div>
+    <div class="course">
+      <h3>Business Administration</h3>
+      <p>Develop leadership and management skills.</p>
+    </div>
+    <div class="course">
+      <h3>Engineering</h3>
+      <p>Explore mechanical, civil, and electrical fields.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact Us</h2>
+  <p>Email: info@Aissms polytechnic.com</p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Aissms Polytechnic| All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
